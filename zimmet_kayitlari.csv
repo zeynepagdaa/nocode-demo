@@ -1,0 +1,20 @@
+id,ekipman_id,ekipman_adi,kullanici_id,ad_soyad,alis_tarihi,teslim_tarihi,durum,created_at
+1,6,Telsiz Seti,3,Can Öztürk,2026-12-01,2026-12-17,Teslim Edildi,2026-12-16 20:22:50.647768+00
+2,2,Kamera,5,Elif Şahin,2026-12-03,2026-12-11,Zimmetli,2026-12-16 20:22:50.647768+00
+3,2,Kamera,2,Ayşe Yılmaz,2026-12-12,2026-12-22,Zimmetli,2026-12-16 20:22:50.647768+00
+4,7,Taşınabilir Osiloskop,1,Zeynep Ağda,2026-12-10,2026-12-24,Zimmetli,2026-12-16 20:22:50.647768+00
+5,1,Dizüstü Bilgisayar,6,Burak Aydın,2026-12-09,2026-12-25,Zimmetli,2026-12-16 20:22:50.647768+00
+6,1,Dizüstü Bilgisayar,7,Selin Demir,2026-12-14,2026-12-28,Zimmetli,2026-12-16 20:22:50.647768+00
+7,3,Mikrodenetleyici Seti,4,Mehmet Kaya,2026-12-11,2026-12-26,Zimmetli,2026-12-16 20:22:50.647768+00
+8,3,Mikrodenetleyici Seti,1,Zeynep Ağda,2026-12-15,2026-12-30,Zimmetli,2026-12-16 20:22:50.647768+00
+9,4,Mesafe Sensörü,4,Mehmet Kaya,2026-12-13,2026-12-27,Zimmetli,2026-12-16 20:22:50.647768+00
+10,6,Telsiz Seti,7,Selin Demir,2026-12-15,2026-12-29,Zimmetli,2026-12-16 20:22:50.647768+00
+11,8,Projeksiyon Cihazı,2,Ayşe Yılmaz,2026-11-10,2026-11-18,Teslim Edildi,2026-12-16 20:22:50.647768+00
+12,5,Isı ve Nem Sensörü,3,Can Öztürk,2026-11-20,2026-11-28,Teslim Edildi,2026-12-16 20:22:50.647768+00
+16,7,Taşınabilir Osiloskop,6,Burak Aydın,2026-12-16,2026-12-30,Zimmetli,2026-12-16 20:36:57.409718+00
+17,8,Projeksiyon Cihazı,7,Selin Demir,2026-12-17,2026-12-18,Teslim Edildi,2026-12-17 18:44:54.88755+00
+18,1,Dizüstü Bilgisayar,6,Burak Aydın,2026-12-17,2026-12-17,Teslim Edildi,2026-12-17 18:45:56.770257+00
+19,5,Isı ve Nem Sensörü,5,Elif Şahin,2026-12-17,2026-12-17,Teslim Edildi,2026-12-17 19:32:09.812987+00
+20,4,Mesafe Sensörü,6,Burak Aydın,2026-12-17,2026-12-25,Zimmetli,2026-12-17 20:25:17.959917+00
+21,5,Isı ve Nem Sensörü,8,Yeni,2026-12-17,2026-12-23,Zimmetli,2026-12-17 20:29:29.119309+00
+22,8,Projeksiyon Cihazı,7,Selin Demir,2026-12-18,2026-12-25,Zimmetli,2026-12-18 07:30:23.892172+00

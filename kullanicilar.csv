@@ -1,0 +1,10 @@
+id,ad_soyad,eposta,rol,departman_id,departman_adi,created_at
+1,Zeynep Ağda,zeynep.agda@kurum.org.tr,Bilgisayar Mühendisi,1,Ar-Ge ve Donanım,2026-12-16 20:22:50.647768+00
+2,Ayşe Yılmaz,ayse.yilmaz@kurum.org.tr,IT Yöneticisi,2,Bilgi İşlem (IT),2026-12-16 20:22:50.647768+00
+3,Can Öztürk,can.ozturk@kurum.org.tr,Saha Koordinatörü,3,Saha Operasyonları,2026-12-16 20:22:50.647768+00
+4,Mehmet Kaya,mehmet.kaya@kurum.org.tr,Gömülü Sistem Uzmanı,1,Ar-Ge ve Donanım,2026-12-16 20:22:50.647768+00
+5,Elif Şahin,elif.sahin@kurum.org.tr,İçerik ve Medya Uzmanı,4,Medya ve İletişim,2026-12-16 20:22:50.647768+00
+6,Burak Aydın,burak.aydin@kurum.org.tr,Teknik Destek Uzmanı,2,Bilgi İşlem (IT),2026-12-16 20:22:50.647768+00
+7,Selin Demir,selin.demir@kurum.org.tr,Saha Teknisyeni,3,Saha Operasyonları,2026-12-16 20:22:50.647768+00
+8,Yeni,testkayit@test.com,Personel,5,İnsan Kaynakları,2026-12-17 19:18:18.789121+00
+9,Ad Soayd ,adsoyad@deneme.org.tr,Koordinatör,5,İnsan Kaynakları,2026-12-17 19:18:46.871512+00
