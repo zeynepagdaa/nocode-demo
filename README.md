@@ -7,6 +7,7 @@ iadeleri anlık izlemesini hedefler.
 NOT: Platform bağımlılığı aşılamadığı için projeyi dışarı aktaramıyorum. Herhangi bir kod bloğu ya da çalışan program paylaşamıyorum. Veritabanı tasarım kısıtları,
 veritabanının ana tabloları, önizleme ekran görüntüleri ve kısa açıklamalarını ekledim. SQL komutlarını ise platformdan bağımsız şekilde tasarım sürecinde yazdım.
 
+# Ekran Görüntüleri
 ![Ana Sayfa](screenshots/anasayfa_ss.png) 
 
 ![Zimmet Kayıtları Sekmesi](screenshots/zimmet_kayitlari_ss.png)
@@ -18,6 +19,42 @@ veritabanının ana tabloları, önizleme ekran görüntüleri ve kısa açıkla
 ![Kullanıcılar Sekmesi](screenshots/kullanicilar_ss.png)
 
 ![Departmanlar Sekmesi](screenshots/departmanlar_ss.png)
+
+# ER Diyagramı
+```mermaid
+erDiagram
+    DEPARTMANLAR ||--o{ KULLANICILAR : icerir
+    KULLANICILAR ||--o{ ZIMMET_KAYITLARI : alir
+    EKIPMANLAR ||--o{ ZIMMET_KAYITLARI : zimmetlenir
+
+    DEPARTMANLAR {
+        int id PK
+        text departman_adi
+    }
+    KULLANICILAR {
+        int id PK
+        text ad_soyad
+        text eposta
+        text rol
+        int departman_id FK
+    }
+    EKIPMANLAR {
+        int id PK
+        text ekipman_adi
+        text kategori
+        int toplam_stok
+        int kalan_stok
+        text photo
+    }
+    ZIMMET_KAYITLARI {
+        int id PK
+        int ekipman_id FK
+        int kullanici_id FK
+        date alis_tarihi
+        date teslim_tarihi
+        text durum
+    }
+```
 
 # Glide
   Glide, iş verilerinden kod yazmadan web ve mobil uyumlu uygulamalar geliştirmeye yarayan bir no-code platformudur.
