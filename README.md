@@ -8,16 +8,26 @@ NOT: Platform bağımlılığı aşılamadığı için projeyi dışarı aktaram
 veritabanının ana tabloları, önizleme ekran görüntüleri ve kısa açıklamalarını ekledim. SQL komutlarını ise platformdan bağımsız şekilde tasarım sürecinde yazdım.
 
 # Ekran Görüntüleri
+Ana sayfada 4 gösterge bulunmaktadır:  Kalan / Toplam Stok, Aktif Zimmet, Geciken ve Kritik Stok.
+Envanterde 3’ten az bulunan ekipman “kritik stok” olarak işaretlenir. Özet kartlarının altında yalnızca durumu "Zimmetli" olan aktif kayıtlar listelenir.
 ![Ana Sayfa](screenshots/anasayfa_ss.png) 
 
+Zimmet Kayıtları, aktif ve tamamlanmış tüm zimmet hareketlerini ekipman, kullanıcı, alış tarihi, teslim tarihi ve durum sütunlarına göre sıralanabilir biçimde sunar.
 ![Zimmet Kayıtları Sekmesi](screenshots/zimmet_kayitlari_ss.png)
+
+Zimmet Kaydı ekranında tüm alanlar zorunludur. 
 ![Zimmet Kaydı Ekranı](screenshots/zimmet_kaydi_ss.png)
 
+Ekipmanlar sekmesinde, envanterdeki cihazlar kategori simgeleri, kategori adları ve Kalan / Toplam stok oranlarıyla listelenir. Aktif zimmet sayısına göre dinamik hesaplanan kalan stok miktarı 3'ün altına düştüğünde sistem otomatik uyarı üretir.
 ![Ekipmanlar Sekmesi](screenshots/ekipmanlar_ss.png)
+
+Ekipman Kaydı Ekranı:
 ![Ekipman Kaydı Ekranı](screenshots/ekipman_kaydi_ss.png)
 
+Kullanıcılar sekmesinde personelin ad-soyad, kurumsal e-posta ve görev rolü bilgileri görüntülenebilir ve güncellenebilir.
 ![Kullanıcılar Sekmesi](screenshots/kullanicilar_ss.png)
 
+Departmanlar sekmesinde ise kurum yönetilir ve sağ alttaki “+ Yeni Kayıt” butonuyla ilgili sekmeye yeni veri eklenir. 
 ![Departmanlar Sekmesi](screenshots/departmanlar_ss.png)
 
 # ER Diyagramı
