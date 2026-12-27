@@ -5,7 +5,19 @@ süreçlerini tek merkezden yönetmek için geliştirilmiş bir prototiptir. Don
 iadeleri anlık izlemesini hedefler.
 
 NOT: Platform bağımlılığı aşılamadığı için projeyi dışarı aktaramıyorum. Herhangi bir kod bloğu ya da çalışan program paylaşamıyorum. Veritabanı tasarım kısıtları,
-veritabanının ana tabloları, önizleme ekran görüntüleri ve kısa açıklamalarını ekledim. SQL komutlarını ise platformdan bağımsız şekilde tasarım sürecinde yazdım. 
+veritabanının ana tabloları, önizleme ekran görüntüleri ve kısa açıklamalarını ekledim. SQL komutlarını ise platformdan bağımsız şekilde tasarım sürecinde yazdım.
+
+![Ana Sayfa](screenshots/anasayfa_ss.png) 
+
+![Zimmet Kayıtları Sekmesi](screenshots/zimmet_kayitlari_ss.png)
+![Zimmet Kaydı Ekranı](screenshots/zimmet_kaydi_ss.png)
+
+![Ekipmanlar Sekmesi](screenshots/ekipmanlar_ss.png)
+![Ekipman Kaydı Ekranı](screenshots/ekipman_kaydi_ss.png)
+
+![Kullanıcılar Sekmesi](screenshots/kullanicilar_ss.png)
+
+![Departmanlar Sekmesi](screenshots/departmanlar_ss.png)
 
 # Glide
   Glide, iş verilerinden kod yazmadan web ve mobil uyumlu uygulamalar geliştirmeye yarayan bir no-code platformudur.
