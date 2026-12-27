@@ -20,24 +20,20 @@ Zimmet Kayıtları, aktif ve tamamlanmış tüm zimmet hareketlerini ekipman, ku
 
 Zimmet Kaydı ekranında tüm alanlar zorunludur. 
 ![Zimmet Kaydı Ekranı](screenshots/zimmet_kaydi_ss.png)
-
-
-
+#
+#
 Ekipmanlar sekmesinde, envanterdeki cihazlar kategori simgeleri, kategori adları ve Kalan / Toplam stok oranlarıyla listelenir. Aktif zimmet sayısına göre dinamik hesaplanan kalan stok miktarı 3'ün altına düştüğünde sistem otomatik uyarı üretir.
 ![Ekipmanlar Sekmesi](screenshots/ekipmanlar_ss.png)
-
-
-
+#
+#
 Ekipman Kaydı Ekranı:
 ![Ekipman Kaydı Ekranı](screenshots/ekipman_kaydi_ss.png)
-
-
-
+#
+#
 Kullanıcılar sekmesinde personelin ad-soyad, kurumsal e-posta ve görev rolü bilgileri görüntülenebilir ve güncellenebilir.
 ![Kullanıcılar Sekmesi](screenshots/kullanicilar_ss.png)
-
-
-
+#
+#
 Departmanlar sekmesinde ise kurum yönetilir ve sağ alttaki “+ Yeni Kayıt” butonuyla ilgili sekmeye yeni veri eklenir. 
 ![Departmanlar Sekmesi](screenshots/departmanlar_ss.png)
 
